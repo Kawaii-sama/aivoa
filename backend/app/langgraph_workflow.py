@@ -217,11 +217,14 @@ def get_graph():
 
 
 def run_complaint_analysis(complaint_id: str, product_name: str, batch_lot_no: str,
-                            description: str, existing_complaints: list[dict]) -> ComplaintState:
+                            description: str, existing_complaints: list[dict],
+                            reporter_name: str = "", reporter_contact: str = "") -> ComplaintState:
     initial_state: ComplaintState = {
         "complaint_id": complaint_id,
         "product_name": product_name,
         "batch_lot_no": batch_lot_no,
+        "reporter_name": reporter_name,
+        "reporter_contact": reporter_contact,
         "description": description,
         "existing_complaints": existing_complaints,
     }
