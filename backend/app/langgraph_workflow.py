@@ -28,6 +28,8 @@ class ComplaintState(TypedDict, total=False):
     complaint_id: str
     product_name: Optional[str]
     batch_lot_no: Optional[str]
+    reporter_name: Optional[str]
+    reporter_contact: Optional[str]
     description: str
     existing_complaints: List[dict]  # [{id, product_name, description}, ...] for duplicate check
 
