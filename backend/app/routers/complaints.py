@@ -73,6 +73,8 @@ def analyze_complaint(complaint_id: str, db: Session = Depends(get_db)):
         complaint_id=complaint.id,
         product_name=complaint.product_name or "",
         batch_lot_no=complaint.batch_lot_no or "",
+        reporter_name=complaint.reporter_name or "",
+        reporter_contact=complaint.reporter_contact or "",
         description=complaint.description,
         existing_complaints=existing_payload,
     )
