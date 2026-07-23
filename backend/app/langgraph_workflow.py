@@ -58,6 +58,8 @@ def completeness_check(state: ComplaintState) -> ComplaintState:
     user = (
         f"Product name: {state.get('product_name') or 'NOT PROVIDED'}\n"
         f"Batch/Lot No: {state.get('batch_lot_no') or 'NOT PROVIDED'}\n"
+        f"Reporter name: {state.get('reporter_name') or 'NOT PROVIDED'}\n"
+        f"Reporter contact: {state.get('reporter_contact') or 'NOT PROVIDED'}\n"
         f"Complaint description: {state['description']}\n\n"
         'Return JSON: {"is_complete": bool, "missing_fields": [string], '
         '"reasoning": string}'
