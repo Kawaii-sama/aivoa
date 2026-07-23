@@ -28,7 +28,7 @@ def call_json(system_prompt: str, user_prompt: str, model: str | None = None) ->
             {"role": "user", "content": user_prompt},
         ],
         temperature=0.2,
-        max_tokens=1024,
+        max_tokens=2048,
         response_format={"type": "json_object"},
     )
     raw = completion.choices[0].message.content
